@@ -1,0 +1,11 @@
+{
+  "version": "0.2.2",
+  "notes": "Reverie 0.2.2",
+  "pub_date": "2026-11-30T08:57:00.889Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMktNSnh0dzFGWVZSSVBZbHNGZkxNS3BhUEJ2NXhjVnkyM0dRTFRKRVFnTnR1N2lncHBHUmZjVUY3QS84bVQySFNtcTFjSVoydWNrcE5RcUhWTHFZSHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI5MDE3CWZpbGU6UmV2ZXJpZV8wLjIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjIKVmRhcmZQRjd5LzFqZEF0ZWszbkhMU0g2RkRXZ3dUNXRPN1N4cmdRajdNVER1R1dIeTBFZExFbWIrU0MvMkZTYkRxMU1GQWw3KzgzYnlEdWR4ckNPQ1E9PQo=",
+      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/0.2.2/Reverie_0.2.2_x64-setup.exe"
+    }
+  }
+}
