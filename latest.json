@@ -1,11 +1,11 @@
 {
-  "version": "0.2.5",
-  "notes": "편집 중인 블록 잠금 · 드라이브 연결 프로젝트는 항상 온라인 · 새 문서 위치 수정 · 서버 요청 절감",
-  "pub_date": "2026-12-01T07:38:37.799Z",
+  "version": "1.0.0",
+  "notes": "1.0 — 탐색기 끌어서 정리와 빈 공간 메뉴 · Obsidian식 그래프 물리 · 버전 비교(diff)와 복원 · 드라이브 프로젝트 항상 온라인 · 편집 중 블록 잠금 · 동기화 요청 대폭 절감",
+  "pub_date": "2026-12-01T12:15:09.017Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMkJHMUNZWkJ1eWc3eXo2bXFYRklFemROVThwLzhGRWV2YlZWOXVlaUt4NzUxaHBvTjBFSE8wUXBvUGpWRFJhSFRNTXNWbkJ1cHRoVlI1aUVoMGdqSHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTEwNzE0CWZpbGU6UmV2ZXJpZV8wLjIuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjUKNkVycUNNNVdYdWthMWRzRDdXYndqNlNHcXQyMHErVjFidmRjQ2FKVWtUWVNvMUhxSGNPOFI2VE5TM2lSTjBuTkovTHpUM1IxdGFHdjF5N244MjREQlE9PQo=",
-      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/0.2.5/Reverie_0.2.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMklySlJ2V3orc1pPSXdSZzNZMFl6bk50UmYwR1BZSElTQmtVU1JqT3VPVE8rM0R4OWJTbmVTOXJ3a2I1ZDhyRVNGODcyOGY4SFhtWW5HT05WZWRjeVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI3MzA1CWZpbGU6UmV2ZXJpZV8xLjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAKNm8wYTdVV2Z0MlU4QUt3TncrOElUdmJkazRWUWZESjNYVW1udmxSaEF6VytWVDNpRkx5bVZCc2t4VDZqOEpxZDFEWTA5V0x2OWtKc1dNOTcrTkZGRFE9PQo=",
+      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/1.0.0/Reverie_1.0.0_x64-setup.exe"
     }
   }
 }
