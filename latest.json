@@ -1,11 +1,11 @@
 {
-  "version": "0.2.4",
-  "notes": "임베드 가로·세로 크기 조절, 핸들 항상 표시, 임베드 컬럼 채움, 프로젝트 목록 돌아가기 버튼",
-  "pub_date": "2026-11-30T11:55:04.096Z",
+  "version": "0.2.5",
+  "notes": "편집 중인 블록 잠금 · 드라이브 연결 프로젝트는 항상 온라인 · 새 문서 위치 수정 · 서버 요청 절감",
+  "pub_date": "2026-12-01T07:38:37.799Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMktuZnVJcUp2TUNEdGVJNnZseW5iYU54bGttSW54TEpiRzIxcWNSZERrQjdGcnNNRENoZEQ3Q2w3WG9hWWlXenZxeGJyN3ZKNDlvYnZnU1dLdWVpMndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM5NzAwCWZpbGU6UmV2ZXJpZV8wLjIuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjQKbmlrRjh6TkU0WCt2Ym5WNHZJaklzZ05meXJ1bUtEQXl3bEo0M0hvZFFyYXB2WDRJdDJWZHpmSjViSkJHbDIyMkZxM0RxVEgvTmhwYVFyMTdwL3ZlQnc9PQo=",
-      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/0.2.4/Reverie_0.2.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMkJHMUNZWkJ1eWc3eXo2bXFYRklFemROVThwLzhGRWV2YlZWOXVlaUt4NzUxaHBvTjBFSE8wUXBvUGpWRFJhSFRNTXNWbkJ1cHRoVlI1aUVoMGdqSHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTEwNzE0CWZpbGU6UmV2ZXJpZV8wLjIuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjUKNkVycUNNNVdYdWthMWRzRDdXYndqNlNHcXQyMHErVjFidmRjQ2FKVWtUWVNvMUhxSGNPOFI2VE5TM2lSTjBuTkovTHpUM1IxdGFHdjF5N244MjREQlE9PQo=",
+      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/0.2.5/Reverie_0.2.5_x64-setup.exe"
     }
   }
 }
