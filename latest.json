@@ -1,11 +1,11 @@
 {
-  "version": "1.0.1",
-  "notes": "Drive 공유 프로젝트 공동편집·에셋 동기화, 데스크톱 볼트 권한/에셋 미러링, 실시간 세션·버전 복원·분할 창 안정화 및 단기 WebSocket 티켓 인증을 반영했습니다.",
-  "pub_date": "2026-12-02T09:11:20.111Z",
+  "version": "1.0.2",
+  "notes": "목록-프로젝트 전환 시 로비 연결 유지 및 퇴장 시 접속 상태 즉시 정리 패치를 반영했습니다.",
+  "pub_date": "2026-12-04T00:39:58.730Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMkRUMGtlckRaYTN3VW9JN3p0eU93bE8rQ2R2aGtSeTlZZk9tN3hPam1MWmZQTlhJYTBCQ2c5WnlDZlkxclY4Vy9Td1dJbE5mMWFYcTVvLy9ocGdRT0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAyNjcyCWZpbGU6UmV2ZXJpZV8xLjAuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjEKWkU4NlFKTS80SklNK3BJT1VqR29YL0x3MEN6akFWWjZwSnBoK3c4SU5VclFQQ25wT3ZrOHhYSGo0KzVKTHUra0NUbFNNOUdxNUJERE5jTzJ3aWtUQVE9PQo=",
-      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/1.0.1/Reverie_1.0.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMkRSUmZXenZDZTM1WWp4K29MQlRPRWlHYXZ2TUw5SmRZOHZhNmtWZ2dGdUVZMjJnend1UUg4K29iVXAvaSsrQitXNHZpVTNHcWIxVnEvSVVPNmhaMWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ0NzkyCWZpbGU6UmV2ZXJpZV8xLjAuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjIKYjFaemRGTmVPLy9ZTmx4TWFhMnRuQjduUTZvQTNzRUwvemtYVkg2dHJXSlZmWEUvWFhuQWRrcXVtOXNUNFl5K0dWb0lockFNWTdORDY5bnFycHdLRFE9PQo=",
+      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/1.0.2/Reverie_1.0.2_x64-setup.exe"
     }
   }
 }
