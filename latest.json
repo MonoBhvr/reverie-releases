@@ -1,11 +1,11 @@
 {
-  "version": "1.0.4",
-  "notes": "새 앱 아이콘 적용, Google 다시 연결하기 버튼 상시 표시 및 데스크톱 Google 승인 창 외부 브라우저 열기 수정.",
-  "pub_date": "2026-12-07T01:57:45.916Z",
+  "version": "1.0.5",
+  "notes": "파일 탐색기 드래그 이동 수정 및 새 버전 감지 시 업데이트 확인 팝업을 추가했습니다.",
+  "pub_date": "2026-12-07T02:53:06.915Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMkJvT0F2QWV3ZFo4QjFZa1pXZkZ1dnpHdTcrVTg1R0w0L1dJWHRLMmV0SVNlTnVuai9WNkNTUnBZbnZ1SEsvWGpQK21JN1BYNmtpU1Nwa1Fqc0VzSXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjA4NjUxCWZpbGU6UmV2ZXJpZV8xLjAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQKNDhhdnB3cmp5ZWVrMVM2d3RhYzJHK1hpbDl2RnowQ3BTT2c3Y0sxYTd0cElZYzhGeE5SS3ZXbU1lUC9DQnluYUJKU2c2azBHWjVLWUJxMEUxU3g3Q0E9PQo=",
-      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/1.0.4/Reverie_1.0.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMk1ldGsxaUlKQnB6LzY0b1ZnMHBWTW15UXVIMkJDcDBsamZ0VVZmSVRMTWNkeUMwSjJVUm1xM09xczAwUnN4VGR3V3RwR2trOE5zeU9iRmJNbUdBZUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjExOTgxCWZpbGU6UmV2ZXJpZV8xLjAuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjUKSGV4OVJJY3Z3dWNYNitERDVQajJXaXgrdE1NVGh6ZnBaNGNIYkRjbVp0Z3VTY1dYUjMrNDRqSk52UXBFeUxpZWpubWVNNGt1bldUZk5JUXZLcE5EQ1E9PQo=",
+      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/1.0.5/Reverie_1.0.5_x64-setup.exe"
     }
   }
 }
