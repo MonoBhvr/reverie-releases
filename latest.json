@@ -1,11 +1,11 @@
 {
-  "version": "1.0.10",
-  "notes": "Tauri 로컬 루프백 중개 프록시를 추가해 Tailscale HTTP 서버에 즉시 연결되도록 수정하고, 편집 배치 지연을 제거해 실시간 즉시 동기화로 복원했습니다.",
-  "pub_date": "2026-12-07T06:34:32.192Z",
+  "version": "1.0.11",
+  "notes": "로컬 중개 프록시를 고정 포트(127.0.0.1:27431)로 바인딩해 공용 인터넷 공개 없이 Google Drive OAuth 연동이 동작하도록 수정했습니다.",
+  "pub_date": "2026-12-07T06:45:28.876Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMkk3Mkc1MTVabm1BeW9XMnZ4NmRTcHUrVTR0cXNWZkcyWG1kd3Rsbno1czNNTmxMRnVIcVI1THg1bzZMa3V3U0N4M2c0MU1RYm1UVENQckF0U3hoTkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI1MjYyCWZpbGU6UmV2ZXJpZV8xLjAuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMAp1eHB1dCtzOEtpbnE3akkwRHloNkhwRFM2TjZYRmFITlhrWmVDaEZjSis5dU1FN2NMYVhyM3g5SnVQTVBXSEJPdUd4MFg2enZ3b3Rua3J1UmsxUEJCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/1.0.10/Reverie_1.0.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMlBlS2V1T0VHM3pnd3FkN2d3U2tjVW5Ba1VWN2FPNVNQdTAvQk1aSnZUVFJraUF0U084NzNLSkxvbGlzanlwc0N4OS9RTENweWJLREE0Umhkck1TS2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI1OTE5CWZpbGU6UmV2ZXJpZV8xLjAuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMQpSM2xnR1FzRmUxblk3cVBqV3hqOVdZVURabzRkNG5EU3Y3MEgxKzV3S2tFM2pWdDVyOTcwWXhRRlBaU3VhL1IvS0YvQ0FQSkdLZXBZRnM3MlJXejhBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/1.0.11/Reverie_1.0.11_x64-setup.exe"
     }
   }
 }
