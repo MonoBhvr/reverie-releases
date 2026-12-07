@@ -1,11 +1,11 @@
 {
-  "version": "1.0.8",
-  "notes": "이미지·영상 첨부 시 즉시 미리보기 및 오른쪽 상단 원형 업로드 진행도·완료 체크 표시를 추가했습니다.",
-  "pub_date": "2026-12-07T04:31:49.414Z",
+  "version": "1.0.9",
+  "notes": "기본 중개 서버를 Tailscale(100.93.204.127:27431)로 전환하고 설정에서 중개 서버 주소 변경 및 연결 테스트를 지원합니다.",
+  "pub_date": "2026-12-07T06:15:25.180Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMkxlbnBqWU1SQUZKaU1tQ3VRL2dFR2RnZDNRV2FBdEhkVTdNTzBtUXhZbVRJWFBPODRYWFNCMk1vek1kNUkyeTNRS3Q5eUViQ2c3UjBXdWtBOGtjeXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjE3OTAzCWZpbGU6UmV2ZXJpZV8xLjAuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjgKZ3ZIcFVxLzBReW1SQURjSlNFdnY5WjBjOGFvNXVyR2wxM3R2dmVtd1NXdU4vM0JJQVpJcXNDQkpBZkxBd1FRdnJnRE1WY2pRdlg0eTZsdlBLQVIvQkE9PQo=",
-      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/1.0.8/Reverie_1.0.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMk1zcU1NdFprQlE4OHE0VVZ6a3ZWTlM2MGJVcml4VTJNNGhQTERQR2hLR29XK1J0QkJCcXRMUTdFR3FGV1RmRUdtVzVtelpWa3ZOem5NQk1lTFNGaFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI0MTE2CWZpbGU6UmV2ZXJpZV8xLjAuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjkKb1Z4NTZ3Ym1YcWlmR2dhTnRSRExUTXVoSC9qbzhnaGRObW00aXRrdllIbEdsVjJiSC83bGplWFF6U1orSDQ1ZW1YQ0ZhNWV0ZGpJUDQyUlhmUEFmQlE9PQo=",
+      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/1.0.9/Reverie_1.0.9_x64-setup.exe"
     }
   }
 }
