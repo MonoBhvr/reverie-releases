@@ -1,11 +1,11 @@
 {
-  "version": "1.0.9",
-  "notes": "기본 중개 서버를 Tailscale(100.93.204.127:27431)로 전환하고 설정에서 중개 서버 주소 변경 및 연결 테스트를 지원합니다.",
-  "pub_date": "2026-12-07T06:15:25.180Z",
+  "version": "1.0.10",
+  "notes": "Tauri 로컬 루프백 중개 프록시를 추가해 Tailscale HTTP 서버에 즉시 연결되도록 수정하고, 편집 배치 지연을 제거해 실시간 즉시 동기화로 복원했습니다.",
+  "pub_date": "2026-12-07T06:34:32.192Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMk1zcU1NdFprQlE4OHE0VVZ6a3ZWTlM2MGJVcml4VTJNNGhQTERQR2hLR29XK1J0QkJCcXRMUTdFR3FGV1RmRUdtVzVtelpWa3ZOem5NQk1lTFNGaFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI0MTE2CWZpbGU6UmV2ZXJpZV8xLjAuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjkKb1Z4NTZ3Ym1YcWlmR2dhTnRSRExUTXVoSC9qbzhnaGRObW00aXRrdllIbEdsVjJiSC83bGplWFF6U1orSDQ1ZW1YQ0ZhNWV0ZGpJUDQyUlhmUEFmQlE9PQo=",
-      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/1.0.9/Reverie_1.0.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMkk3Mkc1MTVabm1BeW9XMnZ4NmRTcHUrVTR0cXNWZkcyWG1kd3Rsbno1czNNTmxMRnVIcVI1THg1bzZMa3V3U0N4M2c0MU1RYm1UVENQckF0U3hoTkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI1MjYyCWZpbGU6UmV2ZXJpZV8xLjAuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMAp1eHB1dCtzOEtpbnE3akkwRHloNkhwRFM2TjZYRmFITlhrWmVDaEZjSis5dU1FN2NMYVhyM3g5SnVQTVBXSEJPdUd4MFg2enZ3b3Rua3J1UmsxUEJCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/1.0.10/Reverie_1.0.10_x64-setup.exe"
     }
   }
 }
