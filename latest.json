@@ -1,11 +1,11 @@
 {
-  "version": "1.0.6",
-  "notes": "이미지 및 영상 첨부(드래그·붙여넣기·슬래시 메뉴, 상대 경로 참조, Google Drive 원본 업로드 및 로컬 저장)를 추가했습니다.",
-  "pub_date": "2026-12-07T03:32:19.536Z",
+  "version": "1.0.7",
+  "notes": "협업 중 다른 사용자가 접속할 때 문서가 새 사용자 기준으로 초기화되던 문제를 수정했습니다.",
+  "pub_date": "2026-12-07T04:21:43.601Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMkhzZWJVa3lSM3hBYzg5SmdNcXZvRFhGS25pVkxpNTEvTU9NZk9QWEV6aTZWd3NpNFhqKzJBUzVud0RaZ2pOK0ZWRTZDNHE4SWRFam9hSGJiYjB2Y1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjE0MzMzCWZpbGU6UmV2ZXJpZV8xLjAuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjYKZG9MZTF5ZFgwSld0MHFyK0pGQ3dSa290dHR3NHRSQkxIL3hBWHFBUGZNVVRpVnJYOGZiT01xc1F2TWVOaEhJVkFsYlVuNHdDTU16bFJkbWMvdHRNRFE9PQo=",
-      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/1.0.6/Reverie_1.0.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMlA5UmxFN3J6WW9BYXU0SmVqVW5Oc2ZkdGxRYldqcWg3WTJvWFAxcjhyalliTnMvb3IyMUR3MUlsSWxDejZGN1VZbGRvaCtqaW9FUjM1czRYSkhHMFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjE3Mjk4CWZpbGU6UmV2ZXJpZV8xLjAuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjcKOU94SDl4YzFPR3FpVWFIcUwrUlpncEttQWZHdG1nQmdUUFp5ZS9HYVA2d1prdk5lMFhkR2JtSEZtZHpySzFuZmxIY1VicjIzUlNvSUdKSnN1WXRYQXc9PQo=",
+      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/1.0.7/Reverie_1.0.7_x64-setup.exe"
     }
   }
 }
