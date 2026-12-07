@@ -1,11 +1,11 @@
 {
-  "version": "1.0.3",
-  "notes": "Google Drive 공유 실패 상세 안내 및 연결 만료 시 자동 재연결 유도 패치를 반영했습니다.",
-  "pub_date": "2026-12-06T23:51:03.435Z",
+  "version": "1.0.4",
+  "notes": "새 앱 아이콘 적용, Google 다시 연결하기 버튼 상시 표시 및 데스크톱 Google 승인 창 외부 브라우저 열기 수정.",
+  "pub_date": "2026-12-07T01:57:45.916Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMkZveUdCMEp2ZDdnWE9xR1hRZnUxRmwrSzBOM0N0QjBTaVQvV0xMbW1VQjY2bWttb29EeDlydDVwWjhuelhuSlNmSUZhTWIxais0Q2xPUG03THl1bnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjAxMDU3CWZpbGU6UmV2ZXJpZV8xLjAuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjMKY0pDOTU4K1QyRHpUR0FXZllDSjMyOGRYRGFSa0k0RzlPQVJwdklMaUFpblFrOFBGVENadDc0RlFmTWV5UWNFbW1oTVl1MUQ4OGpvaTR1YWQvN0Q3RGc9PQo=",
-      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/1.0.3/Reverie_1.0.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNnhZWVVORW4rMkJvT0F2QWV3ZFo4QjFZa1pXZkZ1dnpHdTcrVTg1R0w0L1dJWHRLMmV0SVNlTnVuai9WNkNTUnBZbnZ1SEsvWGpQK21JN1BYNmtpU1Nwa1Fqc0VzSXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjA4NjUxCWZpbGU6UmV2ZXJpZV8xLjAuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQKNDhhdnB3cmp5ZWVrMVM2d3RhYzJHK1hpbDl2RnowQ3BTT2c3Y0sxYTd0cElZYzhGeE5SS3ZXbU1lUC9DQnluYUJKU2c2azBHWjVLWUJxMEUxU3g3Q0E9PQo=",
+      "url": "https://raw.githubusercontent.com/MonoBhvr/reverie-releases/main/installers/1.0.4/Reverie_1.0.4_x64-setup.exe"
     }
   }
 }
